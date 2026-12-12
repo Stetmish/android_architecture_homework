@@ -1,6 +1,7 @@
 package com.tinkoff.android_homework.di
 
-//import com.tinkoff.android_homework.data.network.repo.detail.DetailRepository
+import com.tinkoff.android_homework.data.network.repo.detail.DetailRepository
+import com.tinkoff.android_homework.data.network.repo.detail.SubscribeDetailRepositoryImpl
 import com.tinkoff.android_homework.data.network.repo.operations.OperationsRepository
 import com.tinkoff.android_homework.data.network.repo.operations.OperationsRepositoryImpl
 import com.tinkoff.android_homework.data.network.repo.total.TotalRepository
@@ -28,9 +29,9 @@ abstract class NetworkModule {
         impl: OperationsRepositoryImpl,
     ): OperationsRepository
 
-//    @Binds
-//    abstract fun bindDetailRepository(
-//        impl: SubscribeDetailRepositoryImpl,
-//    ): DetailRepository
+    @Binds
+    abstract fun bindDetailRepository(
+        impl: SubscribeDetailRepositoryImpl,
+    ): DetailRepository
 
 }
